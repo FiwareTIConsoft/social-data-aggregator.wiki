@@ -1,5 +1,5 @@
 # SETTING UP THE START-ALL SCRIPT:
------------------------------------
+
 This script launches all the modules of the real-time part of the social data aggregator. 
 
 Under the /scripts folder there are two files:
