@@ -1,5 +1,4 @@
 # OVERVIEW
----------------
 
 Over time all generations have come to embrace the changes social network has brought about. Nowadays online social media have gained astounding worldwide growth and popularity. They are generating a huge amount of records about users’ activities and also attracting attention from variety of researchers and companies worldwide. Every day data collected by social networks are gathered and feed a variety of analytics (users behavior, habits, topic trends..) which are capable of extracting significant patterns and further analisys.
 The aim of Social Data Aggregator (SDA) GE is to retrieve data from different  Social Networks and provide different analytics  depending on user needs. The GE relies on Apache Spark for computation on data.
