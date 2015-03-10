@@ -27,3 +27,24 @@ In this section of the configuration file there are all the properties regarding
 | twConsumerSecret   | NO   | Consumer Secret of the twitter application |
 | twToken   | NO   | User token |
 | twTokenSecret   | NO   | User token secret |
+
+#### Node Configurations
+In this section of the configuration file there are the configurations regarding the node that hosts the driver:
+
+| Key Name | Optional | Description |
+| -------- | -------- | -------- |
+| nodeName   | NO   | The name of the node (the value must be the same of the field monitoring_from_node in the db model in case you use the default DAO). This property is needed in case of multiple instances of the collector in nodes that have different Public IPs but share the same rdbms. In this way you can choose which key will be monitored from a target node. |
+| proxyPort   | YES   | (Uncomment this property in case you use a proxy  for outbound connections) The proxy port |
+| proxyHost   | YES   | (Uncomment this property in case you use a proxy  for outbound connections) The proxy host |
+
+#### Spark  Configurations
+In this section of the configuration file there are the configurations regarding the spark Streaming Context:
+
+| Key Name | Optional | Description |
+| -------- | -------- | -------- |
+| numMaxCore   | YES   | Number of cores to associate to this application (in case you have to run multiple streaming application) If you run just the collector you can comment this property |
+| checkpointDir   | NO   | Directory where spark will save this application  checkpoints |
+| sparkBatchDurationMillis   | NO   | Duration of the batch (in milliseconds). It is the basic interval at which the system with receive the data in batches |
+| sparkCleanTTL   | NO   | User token secret |
+| twitterInserterWindowDuration   | NO   | User token secret |
+| twitterInserterWindowSlidingInterval   | NO   | User token secret |
