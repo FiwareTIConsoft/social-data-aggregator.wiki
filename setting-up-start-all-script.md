@@ -1,4 +1,4 @@
-# SETTING UP THE START-ALL/START-ENV SCRIPT:
+# SETTING UP THE START-ALL/START-ENV SCRIPTS:
 
 This script launches all the modules of the real-time part of the social data aggregator. 
 
