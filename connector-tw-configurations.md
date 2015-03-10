@@ -18,7 +18,7 @@ You can find the model of the default DAO in social-data-aggregator/data_model i
 ** **Twitter Configurations:** In this section of the configuration file there are all the properties regarding the connection with Twitter:
 
 | Key Name | Optional | Description |
-| -------- | -------- |
+| -------- | -------- | -------- |
 | twConsumerKey   | NO   | Consumer Key of the twitter application |
 | twConsumerSecret   | NO   | Consumer Secret of the twitter application |
 | twToken   | NO   | User token |
