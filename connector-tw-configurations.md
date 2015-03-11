@@ -47,6 +47,16 @@ In this section of the configuration file there are the configurations regarding
 | sparkBatchDurationMillis   | NO   | Duration of the batch (in milliseconds). It is the basic interval at which the system with receive the data in batches |
 | sparkCleanTTL   | NO   | Duration (seconds) of how long Spark will remember any metadata (stages generated, tasks generated, etc.). Periodic cleanups will ensure that metadata older than this duration will be forgotten. |
 | twitterInserterWindowDuration   | NO   | Duration of the window. Both the window duration and the slide duration must be multiples of the batch interval. Save frequency for gathered data. |
-| twitterInserterWindowSlidingInterval   | NO   | Window sliding interval. The interval at which the window will slide or move forward.
-(set equal to the twitterInserterWindowDuration to avoid duplicated data saved) |
+| twitterInserterWindowSlidingInterval   | NO   | Window sliding interval. The interval at which the window will slide or move forward. (set equal to the twitterInserterWindowDuration to avoid duplicated data saved) |
+
+#### App Configurations
+In this section of the configuration file there are the configurations regarding the app:
+
+| Key Name | Optional | Description |
+| -------- | -------- | -------- |
+| serverPort   | NO   | The port on which jetty server will listen. Needed to start,restart,stop the collector. |
+| savePartitions | NO   | Number of partition to coalesce before save. Equals one will generate one file containing raw tweets for window.|
+| dataOutputFolder   | NO   | the folder where the raw data will be saved |
+| dataRootFolder  | NO   | Root folder on which data will be saved. Example: dataOutputFolder=file://tmp/data and dataRootFolder=raw will save data on file://tmp/data/raw/... |
+| daoClass   | YES   | class for the custom dao if you don't want to use the default one |
 
