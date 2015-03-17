@@ -32,9 +32,9 @@ In order to run consumer-tw-tot batch analytics start the shell script under the
 
 |OPTION NAME | DESCRIPTION |
 | -------- | -------- | 
-| from | Spark master address (spark://MASTER_IP:MASTER_PORT) or local  |
-| to| absolute path to spark home |
-| roundMode |  Default input data path (where raw data,  on which analysis have to be done, are stored) |
-
+| from | time from which you want to start the analysis (ISO8601 format) e.g 2015-02-18T17:00:00+01  |
+| to | time to which you want to stop the analysis (ISO8601 format) e.g 2015-02-28T17:00:00+01 |
+| roundMode | define the round mode on the creation time. Possible options are: * min: round on minute  * hour: round on hour  * day: round on day |
+| granMin |  **valid only if round mode is min.** Granularity,if you want to group in minute intervals (e.g gran=5 will group by 5 minutes -> the number of tweets in 5 minutes) |
 
 
