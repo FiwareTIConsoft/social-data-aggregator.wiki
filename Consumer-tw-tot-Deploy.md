@@ -16,7 +16,7 @@ To deploy consumer-tw-tot-stream
 ## BATCH DEPLOY:
 In order to run consumer-tw-tot batch analytics start the shell script under the folder sda/scripts/consumer-tw-tot/start-tw-tot-batch.sh after providing the following settings:
 
-1. on sda/scripts/consumer-tw-tot/consumer-tw-tot-confs.cfg set the following properties:
+* on sda/scripts/consumer-tw-tot/consumer-tw-tot-confs.cfg set the following properties:
 
 |KEY NAME | DESCRIPTION |
 | -------- | -------- | 
@@ -24,7 +24,7 @@ In order to run consumer-tw-tot batch analytics start the shell script under the
 | SPARK_HOME | absolute path to spark home |
 | INPUT_DATA_PATH |  Default input data path (where raw data,  on which analysis have to be done, are stored) |
 
-2. **start-tw-tot-batch.sh** script:
+* **start-tw-tot-batch.sh** script:
 
 ```./start-tw-tot-batch.sh --help ```
 
