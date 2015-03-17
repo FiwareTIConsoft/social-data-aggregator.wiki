@@ -30,3 +30,6 @@ This is the configuration file for the internal bus. By default is filled with a
 2. Set the properties you need for your implementation into the bus_impl.conf file
 3. Put the path to your implementation as the value for the property busConnImplClass into the **TwTotConsumerProps.properties** file (e.g “com.mypackage.MyImplClass”)
 
+###TwTotConsumerProps.properties:
+
+####COMMONS CONFIGURATIONS:
