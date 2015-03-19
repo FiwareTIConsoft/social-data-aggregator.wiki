@@ -1,7 +1,7 @@
 1. [Home](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki)
 2. [Installation](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/Installation)
 3. [Setting up start-all script](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/connector-tw-configurations)
-4. Connectors
+4. [Connectors](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/connectors)
     1. [Setting up connector-tw](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/connector-tw-configurations)
 5. Consumers
     1. consumer-tw-tot
