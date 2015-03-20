@@ -4,7 +4,7 @@
 4. [Connectors](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/connectors)
     1. [Setting up connector-tw](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/connector-tw-configurations)
 5. [Consumers](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/consumers)
-    1. consumer-tw-tot
+    1. [consumer-tw-tot](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/consumer-tw-tot)
         1. [Setting up consumer-tw-tot](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/Setting-up-consumer-tw-tot)
         2. [Deploy](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/Consumer-tw-tot-Deploy)
 
