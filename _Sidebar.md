@@ -7,8 +7,9 @@
     1. [consumer-tw-tot](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/consumer-tw-tot)
         1. [Setting up consumer-tw-tot](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/Setting-up-consumer-tw-tot)
         2. [Deploy](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/Consumer-tw-tot-Deploy)
-
-
+    2. [consumer-gra](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/consumer-gra)
+       1. [Setting up consumer-gra](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/setting-up-consumer-gra)
+       2. [Deploy](https://github.com/FiwareTIConsoft/social-data-aggregator/wiki/consumer-gra-deploy)
 
 
 
